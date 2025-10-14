@@ -1,4 +1,19 @@
-int-serve para guardar numeros inteiros
+""" int-serve para guardar numeros inteiros
 float-serve para numeros com pontos
 sting/str-sei la
 input-digitar qqualquer cois pelo teclado
+
+
+Operadores aritmeticos
+>< >= <= ==
+Estruturas condicionais simples e aninhadas (if)
+if media>10;
+expressão :
+print("alguma coisa")
+Else:
+print("outra coisa")
+
+if dinheiro>=1000:
+print("vou à disney")
+Else:
+print("#chateado") """
