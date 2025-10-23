@@ -1,7 +1,7 @@
 """ int-serve para guardar numeros inteiros
 float-serve para numeros com pontos
 sting/str-sei la
-input-digitar qqualquer cois pelo teclado
+input-digitar qualquer cois pelo teclado
 
 
 Operadores aritmeticos
@@ -17,3 +17,9 @@ if dinheiro>=1000:
 print("vou à disney")
 Else:
 print("#chateado") """
+""" if("imc == 17 : ")
+   print("muito abaixo do peso")
+elif imc >17 and imc <=18,5 ;
+
+print("Abaixo peso")
+elif imc >18,5 and imc<=ps """
